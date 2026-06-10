@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CryptoBase — Learn Cryptocurrency</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- TICKER TAPE -->
+  <div class="ticker-wrap">
+    <div class="ticker" id="ticker">
+      <span>BTC — Bitcoin: Digital Gold &nbsp;///&nbsp;</span>
+      <span>ETH — Ethereum: Smart Contracts &nbsp;///&nbsp;</span>
+      <span>DeFi — Decentralized Finance &nbsp;///&nbsp;</span>
+      <span>NFT — Non-Fungible Tokens &nbsp;///&nbsp;</span>
+      <span>PoW — Proof of Work &nbsp;///&nbsp;</span>
+      <span>PoS — Proof of Stake &nbsp;///&nbsp;</span>
+      <span>HODL — Hold On for Dear Life &nbsp;///&nbsp;</span>
+      <span>Gas Fees — Cost of Transactions &nbsp;///&nbsp;</span>
+      <span>Web3 — The Decentralized Web &nbsp;///&nbsp;</span>
+      <span>Halving — Supply Control Mechanism &nbsp;///&nbsp;</span>
+      <span>Cold Wallet — Offline Storage &nbsp;///&nbsp;</span>
+      <span>Altcoin — Any coin besides Bitcoin &nbsp;///&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">Crypto<span>Base</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#what-is-crypto">Basics</a>
+        <a href="#blockchain">Blockchain</a>
+        <a href="#coins">Coins</a>
+        <a href="#wallets">Wallets</a>
+        <a href="#defi">DeFi</a>
+        <a href="#investing">Investing</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-label">Your complete crypto education</div>
+      <h1 class="hero-title">
+        Understand <span class="accent">cryptocurrency</span><br>
+        from first principles.
+      </h1>
+      <p class="hero-sub">No jargon. No hype. Just clear, honest explanations of how digital money works — and how to navigate it wisely.</p>
+      <div class="hero-cta">
+        <a href="#what-is-crypto" class="btn btn-primary">Start Learning</a>
+        <a href="#glossary" class="btn btn-ghost">Browse Glossary</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">21M</span><span class="stat-label">Max Bitcoin Supply</span></div>
+        <div class="stat"><span class="stat-num">~10min</span><span class="stat-label">Bitcoin Block Time</span></div>
+        <div class="stat"><span class="stat-num">~12s</span><span class="stat-label">Ethereum Block Time</span></div>
+        <div class="stat"><span class="stat-num">2009</span><span class="stat-label">Bitcoin Genesis Block</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: WHAT IS CRYPTO -->
+  <section class="content-section" id="what-is-crypto">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 01</div>
+      <h2 class="section-title">What is Cryptocurrency?</h2>
+      <p class="section-intro">Cryptocurrency is digital money secured by cryptography — math so complex that it's practically impossible to counterfeit or double-spend. Unlike dollars or euros, no government or bank controls it.</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🔐</div>
+          <h3>Cryptography</h3>
+          <p>The word "crypto" comes from cryptography — the art of writing and solving codes. Every transaction is secured using mathematical algorithms that make it tamper-proof. Your funds are locked behind a private key: a 256-bit number so large that guessing it would take longer than the age of the universe.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌐</div>
+          <h3>Decentralization</h3>
+          <p>Traditional banks are centralized: one company holds your money and can freeze or confiscate it. Crypto runs on thousands of computers worldwide simultaneously. No single entity controls the network. To shut it down, you'd need to shut down the entire internet.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📖</div>
+          <h3>The Ledger</h3>
+          <p>At its core, cryptocurrency is just a shared record book (a ledger) that everyone agrees on. When Alice sends Bob 1 BTC, that transaction is written into the ledger permanently. Every participant has a copy. No one can go back and erase or alter it.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💸</div>
+          <h3>Why It Matters</h3>
+          <p>1.4 billion people globally are unbanked — they have no access to financial services. Crypto allows anyone with a smartphone to send and receive money globally, earn interest, take out loans, and participate in global commerce — no bank account required.</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-box-label">Key Insight</div>
+        <p>Bitcoin wasn't invented by a bank or government. In 2008, during the global financial crisis, an anonymous person (or group) called <strong>Satoshi Nakamoto</strong> published a 9-page paper describing "a peer-to-peer electronic cash system." On January 3, 2009, the first Bitcoin block — called the Genesis Block — was mined. Embedded in its data: a newspaper headline about bank bailouts. The message was clear.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-title">Key Milestones in Crypto History</div>
+        <div class="tl-item"><span class="tl-year">2008</span><span class="tl-event">Bitcoin whitepaper published by Satoshi Nakamoto</span></div>
+        <div class="tl-item"><span class="tl-year">2009</span><span class="tl-event">Genesis Block mined. First Bitcoin transaction: Satoshi sends 10 BTC to Hal Finney</span></div>
+        <div class="tl-item"><span class="tl-year">2010</span><span class="tl-event">First real-world purchase: 10,000 BTC for two pizzas (now "Bitcoin Pizza Day")</span></div>
+        <div class="tl-item"><span class="tl-year">2013</span><span class="tl-event">Bitcoin reaches $1,000 for the first time. Ethereum whitepaper published by Vitalik Buterin</span></div>
+        <div class="tl-item"><span class="tl-year">2015</span><span class="tl-event">Ethereum mainnet launches, introducing smart contracts to the world</span></div>
+        <div class="tl-item"><span class="tl-year">2017</span><span class="tl-event">ICO boom. Bitcoin hits $20,000. Crypto enters mainstream consciousness</span></div>
+        <div class="tl-item"><span class="tl-year">2020</span><span class="tl-event">DeFi summer. Institutions begin buying Bitcoin. Bitcoin halving reduces block reward to 6.25 BTC</span></div>
+        <div class="tl-item"><span class="tl-year">2021</span><span class="tl-event">Bitcoin reaches all-time high of ~$69,000. El Salvador adopts Bitcoin as legal tender</span></div>
+        <div class="tl-item"><span class="tl-year">2022</span><span class="tl-event">Crypto winter. Ethereum merges to Proof of Stake, cutting energy use by 99.95%</span></div>
+        <div class="tl-item"><span class="tl-year">2024</span><span class="tl-event">Bitcoin spot ETF approved in the US. Fourth Bitcoin halving — reward drops to 3.125 BTC</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: BLOCKCHAIN -->
+  <section class="content-section alt-bg" id="blockchain">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 02</div>
+      <h2 class="section-title">How Blockchain Works</h2>
+      <p class="section-intro">A blockchain is the technology that makes cryptocurrency possible. It's a chain of data blocks, each linked to the one before it — forming an unbreakable, permanent record.</p>
+
+      <div class="two-col">
+        <div>
+          <h3 class="sub-heading">The Block</h3>
+          <p>Each block contains three things: a batch of recent transactions, a timestamp, and a "hash" — a unique fingerprint of all its data. Change even one character and the entire hash changes, making tampering instantly visible.</p>
+
+          <h3 class="sub-heading" style="margin-top:2rem">The Chain</h3>
+          <p>Every block includes the hash of the previous block. This links them together like a chain. To alter a past transaction, an attacker would need to recalculate every subsequent block — and do it faster than the entire honest network is adding new blocks. Mathematically, this is impossible at scale.</p>
+
+          <h3 class="sub-heading" style="margin-top:2rem">The Network</h3>
+          <p>Thousands of computers (nodes) around the world each hold a full copy of the blockchain. When a new block is added, all nodes verify and update their copy. There is no "master copy." If someone tries to cheat, the majority of honest nodes reject the fraudulent version.</p>
+        </div>
+        <div>
+          <div class="block-diagram">
+            <div class="block">
+              <div class="block-label">Block #1 — Genesis</div>
+              <div class="block-field"><span>Transactions:</span> Coinbase (50 BTC)</div>
+              <div class="block-field"><span>Timestamp:</span> 2009-01-03 18:15:05</div>
+              <div class="block-field"><span>Prev Hash:</span> 000000000000…</div>
+              <div class="block-field hash"><span>Hash:</span> 000000000019d6…</div>
+            </div>
+            <div class="chain-link">↓</div>
+            <div class="block">
+              <div class="block-label">Block #2</div>
+              <div class="block-field"><span>Transactions:</span> Alice → Bob: 5 BTC</div>
+              <div class="block-field"><span>Timestamp:</span> 2009-01-09 02:54:25</div>
+              <div class="block-field"><span>Prev Hash:</span> 000000000019d6…</div>
+              <div class="block-field hash"><span>Hash:</span> 00000000839a8e…</div>
+            </div>
+            <div class="chain-link">↓</div>
+            <div class="block">
+              <div class="block-label">Block #3</div>
+              <div class="block-field"><span>Transactions:</span> Bob → Carol: 2 BTC</div>
+              <div class="block-field"><span>Timestamp:</span> 2009-01-09 03:02:10</div>
+              <div class="block-field"><span>Prev Hash:</span> 00000000839a8e…</div>
+              <div class="block-field hash"><span>Hash:</span> 000000004eef45…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-grid three-col" style="margin-top:3rem">
+        <div class="card">
+          <h3>Proof of Work (PoW)</h3>
+          <p>Miners compete to solve a complex math puzzle. The winner adds the next block and earns a reward. This "work" makes cheating expensive — you'd need more computing power than all honest miners combined. Bitcoin uses PoW. It's energy-intensive but battle-tested since 2009.</p>
+        </div>
+        <div class="card">
+          <h3>Proof of Stake (PoS)</h3>
+          <p>Instead of computing power, validators lock up ("stake") their own cryptocurrency as collateral. They're randomly chosen to validate blocks — if they cheat, they lose their stake. Ethereum switched to PoS in 2022, cutting its energy consumption by 99.95%.</p>
+        </div>
+        <div class="card">
+          <h3>Consensus</h3>
+          <p>Consensus mechanisms are the rules by which all nodes agree on which transactions are valid. The goal: reach agreement without a central authority. Other mechanisms include Delegated PoS, Proof of History (Solana), and Proof of Authority — each making different tradeoffs.</p>
+        </div>
+      </div>
+
+      <div class="info-box warning">
+        <div class="info-box-label">Common Misconception</div>
+        <p><strong>Blockchain ≠ Cryptocurrency.</strong> Blockchain is the underlying technology. Cryptocurrency is one application of it. Blockchains can also store supply chain records, medical data, voting records, and more. But most real-world blockchain applications outside of finance have struggled to outperform traditional databases.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: COINS & TOKENS -->
+  <section class="content-section" id="coins">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 03</div>
+      <h2 class="section-title">Coins, Tokens & Altcoins</h2>
+      <p class="section-intro">Not all crypto is the same. Understanding the difference between coins and tokens — and the role of the most important ones — is foundational knowledge.</p>
+
+      <div class="two-col">
+        <div class="card highlight-card">
+          <h3>Coins</h3>
+          <p>A <strong>coin</strong> operates on its own blockchain and serves as that network's native currency. Examples: Bitcoin (BTC) on the Bitcoin blockchain, Ether (ETH) on Ethereum, SOL on Solana.</p>
+          <p>Coins are used to pay for network fees and reward validators. They have their own independent ledgers.</p>
+        </div>
+        <div class="card highlight-card">
+          <h3>Tokens</h3>
+          <p>A <strong>token</strong> is built on top of an existing blockchain using smart contracts. For example, USDC (a stablecoin) and UNI (Uniswap's governance token) are both tokens on Ethereum.</p>
+          <p>Tokens can represent almost anything: currency, ownership in a project, voting rights, or access to a service.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-heading" style="margin-top:3rem;margin-bottom:1.5rem">Major Cryptocurrencies Explained</h3>
+
+      <div class="coin-table">
+        <div class="coin-row header-row">
+          <span>Asset</span><span>Type</span><span>Purpose</span><span>Key Feature</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name"><em>₿</em> Bitcoin (BTC)</span>
+          <span class="tag">Coin</span>
+          <span>Digital store of value / peer-to-peer payments</span>
+          <span>Fixed supply of 21 million coins; first and most secure</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name"><em>Ξ</em> Ethereum (ETH)</span>
+          <span class="tag">Coin</span>
+          <span>Programmable blockchain platform</span>
+          <span>Smart contracts power DeFi, NFTs, DAOs</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">◎ Solana (SOL)</span>
+          <span class="tag">Coin</span>
+          <span>High-speed, low-cost transactions</span>
+          <span>65,000+ TPS using Proof of History consensus</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">⬡ BNB (BNB)</span>
+          <span class="tag">Coin</span>
+          <span>Binance ecosystem utility</span>
+          <span>Used to pay fees on Binance Smart Chain</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">$ USDC / USDT</span>
+          <span class="tag alt">Stablecoin</span>
+          <span>Price-stable medium of exchange</span>
+          <span>1:1 pegged to US Dollar; backed by reserves</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">◈ Polkadot (DOT)</span>
+          <span class="tag">Coin</span>
+          <span>Multi-chain interoperability</span>
+          <span>Connects different blockchains to communicate</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">Ł Litecoin (LTC)</span>
+          <span class="tag">Coin</span>
+          <span>Faster Bitcoin alternative</span>
+          <span>4x faster block time; 84M supply cap</span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-name">✦ Chainlink (LINK)</span>
+          <span class="tag alt">Token</span>
+          <span>Oracle network (real-world data for blockchains)</span>
+          <span>Enables smart contracts to use external data</span>
+        </div>
+      </div>
+
+      <div class="card-grid" style="margin-top:3rem">
+        <div class="card">
+          <h3>Stablecoins</h3>
+          <p>The volatility of crypto makes it impractical for everyday spending. Stablecoins solve this by pegging their value to an asset like the US Dollar. USDC and USDT are backed by real dollar reserves. DAI is backed by crypto collateral. They're essential for DeFi and remittances.</p>
+          <p class="card-warning">⚠️ Not all stablecoins are equal. TerraUSD (UST) collapsed in 2022, wiping out $40 billion in hours. Always understand the backing mechanism.</p>
+        </div>
+        <div class="card">
+          <h3>Altcoins & Memecoins</h3>
+          <p>Any coin that isn't Bitcoin is technically an "altcoin." Most altcoins are speculative and many fail. Memecoins (like Dogecoin and Shiba Inu) are driven almost entirely by community sentiment and social media hype rather than utility.</p>
+          <p class="card-warning">⚠️ Over 90% of altcoins launched in any given year lose most of their value. Approach with extreme caution and only invest what you can lose entirely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: WALLETS -->
+  <section class="content-section alt-bg" id="wallets">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 04</div>
+      <h2 class="section-title">Wallets & Security</h2>
+      <p class="section-intro">A crypto wallet doesn't store your coins — it stores the private keys that prove you own them. Understanding this distinction is the first step to keeping your funds safe.</p>
+
+      <div class="info-box">
+        <div class="info-box-label">The Golden Rule</div>
+        <p><strong>"Not your keys, not your coins."</strong> When your crypto is on an exchange, the exchange holds the private keys. If the exchange gets hacked, goes bankrupt, or freezes withdrawals, you may lose everything. This happened to customers of FTX in 2022, who lost billions when the exchange collapsed.</p>
+      </div>
+
+      <div class="card-grid three-col" style="margin-top:2.5rem">
+        <div class="card">
+          <div class="card-icon">🔥</div>
+          <h3>Hot Wallets</h3>
+          <p>Software connected to the internet. Examples: MetaMask (browser extension), Trust Wallet (mobile). Convenient for daily use and DeFi. Vulnerable to online attacks, malware, and phishing. Best for small amounts you use regularly.</p>
+          <div class="security-bar">
+            <span>Security:</span>
+            <div class="bar-track"><div class="bar-fill" style="width:35%"></div></div>
+            <span class="bar-label">Moderate</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧊</div>
+          <h3>Cold Wallets</h3>
+          <p>Hardware devices (like Ledger or Trezor) that store private keys completely offline. To send funds, you physically confirm on the device. Immune to online attacks. The gold standard for long-term storage of significant amounts.</p>
+          <div class="security-bar">
+            <span>Security:</span>
+            <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+            <span class="bar-label">Very High</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">📄</div>
+          <h3>Paper Wallets</h3>
+          <p>A physical printout of your public and private keys, often as QR codes. Completely offline. The risk: fire, water, theft, or loss. Store in a fireproof safe. Not recommended for beginners due to complexity of safely generating them.</p>
+          <div class="security-bar">
+            <span>Security:</span>
+            <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+            <span class="bar-label">High (if stored well)</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-heading" style="margin-top:3rem">Keys, Addresses & Seed Phrases</h3>
+      <div class="two-col">
+        <div>
+          <div class="key-explainer">
+            <div class="key-item">
+              <div class="key-label">Private Key</div>
+              <div class="key-value mono">5Kb8kLf9zgWQnogidDA76MzPL6TsZZY36hWXM...</div>
+              <p>Like your password + signature combined. Whoever has this controls your funds. Never share it. Never type it online. Never store it in a photo or cloud service.</p>
+            </div>
+            <div class="key-item">
+              <div class="key-label">Public Key / Address</div>
+              <div class="key-value mono">1A1zP1eP5QGefi2DMPTfTL5SLmv7Divf...Na</div>
+              <p>Derived from your private key using one-way cryptography. Share this freely — it's like your account number. People send funds to this address.</p>
+            </div>
+            <div class="key-item">
+              <div class="key-label">Seed Phrase (Recovery Phrase)</div>
+              <div class="key-value mono seed">witch collapse practice feed shame open<br>despair creek road again ice least</div>
+              <p>12 or 24 random words that can regenerate all your keys. This IS your wallet. Write it on paper. Store it somewhere fireproof. Never store digitally.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading">Common Security Threats</h3>
+          <div class="threat-list">
+            <div class="threat-item">
+              <div class="threat-name">Phishing</div>
+              <p>Fake websites and emails that mimic legitimate services to steal your seed phrase or login. Always verify URLs. Bookmark official sites. No legitimate service ever asks for your seed phrase.</p>
+            </div>
+            <div class="threat-item">
+              <div class="threat-name">SIM Swapping</div>
+              <p>Criminals convince your phone carrier to transfer your number to their SIM, bypassing SMS-based 2FA. Use an authenticator app (Google Authenticator, Authy) instead of SMS.</p>
+            </div>
+            <div class="threat-item">
+              <div class="threat-name">Rug Pulls</div>
+              <p>Developers create a token, attract investors, then drain all the liquidity and disappear. Signs: anonymous teams, no audited code, unrealistic promises, locked liquidity expiring soon.</p>
+            </div>
+            <div class="threat-item">
+              <div class="threat-name">Clipboard Hijacking</div>
+              <p>Malware that replaces a copied wallet address with the attacker's address when you paste. Always double-check the first and last 4–5 characters of an address before sending.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: DEFI -->
+  <section class="content-section" id="defi">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 05</div>
+      <h2 class="section-title">DeFi — Decentralized Finance</h2>
+      <p class="section-intro">DeFi recreates traditional financial services — lending, borrowing, trading, earning interest — using smart contracts on a blockchain. No banks, no middlemen, no permission required.</p>
+
+      <div class="card-grid three-col">
+        <div class="card">
+          <div class="card-icon">🔄</div>
+          <h3>DEXs — Decentralized Exchanges</h3>
+          <p>Trade crypto directly from your wallet without a centralized exchange. Uniswap, Curve, and PancakeSwap use <strong>Automated Market Makers (AMMs)</strong> — algorithms that set prices based on supply and demand in liquidity pools, replacing the traditional order book model.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏦</div>
+          <h3>Lending & Borrowing</h3>
+          <p>Protocols like Aave and Compound let you deposit crypto to earn interest, or borrow against your holdings. Everything is governed by code. Rates adjust in real-time based on supply/demand. Over-collateralization (e.g., deposit $150 to borrow $100) prevents defaults.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💧</div>
+          <h3>Liquidity Mining</h3>
+          <p>Provide liquidity to a DEX (deposit pairs of tokens into a pool) and earn a share of trading fees plus governance tokens as reward. This is called <strong>yield farming</strong>. Be aware of <strong>impermanent loss</strong> — a risk unique to AMM liquidity provision.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏛️</div>
+          <h3>DAOs</h3>
+          <p>Decentralized Autonomous Organizations are communities governed by smart contracts and token voting. Holders of a governance token vote on proposals — from changing protocol parameters to spending treasury funds. MakerDAO, Uniswap, and Compound are all governed this way.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌉</div>
+          <h3>Bridges & Layer 2</h3>
+          <p>Moving funds between blockchains requires bridges. Layer 2 networks (Arbitrum, Optimism, Base) process transactions off Ethereum's mainnet and batch them on-chain, dramatically cutting fees. Essential for affordable DeFi participation.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Flash Loans</h3>
+          <p>Borrow millions of dollars with zero collateral — as long as you repay in the same transaction. Used for arbitrage, liquidations, and collateral swaps. Only possible on a blockchain where all steps happen atomically. A fascinating primitive unique to DeFi.</p>
+        </div>
+      </div>
+
+      <div class="info-box warning" style="margin-top:2rem">
+        <div class="info-box-label">DeFi Risks</div>
+        <p>DeFi is powerful but carries unique risks: <strong>Smart contract bugs</strong> can drain billions (over $3B was hacked in DeFi in 2022 alone). <strong>Impermanent loss</strong> can reduce your returns as a liquidity provider. <strong>Protocol insolvency</strong> can occur if collateral values crash faster than liquidations can execute. Always use audited protocols, start small, and understand what you're doing before committing significant funds.</p>
+      </div>
+
+      <h3 class="sub-heading" style="margin-top:3rem">How a Smart Contract Works</h3>
+      <div class="code-block">
+        <div class="code-label">Conceptual Example — Solidity (Ethereum)</div>
+        <pre>
+// A simple escrow smart contract
+contract Escrow {
+    address public buyer;
+    address public seller;
+    uint public amount;
+    bool public released;
+
+    constructor(address _seller) payable {
+        buyer  = msg.sender;     // Person who deploys the contract
+        seller = _seller;        // Person who receives payment
+        amount = msg.value;      // ETH locked in contract
+    }
+
+    // Buyer calls this to release payment to seller
+    function release() public {
+        require(msg.sender == buyer, "Only buyer can release");
+        require(!released, "Already released");
+        released = true;
+        payable(seller).transfer(amount);  // Automatic transfer
+    }
+}
+// No bank needed. No trust needed. The code enforces the rules.</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: INVESTING -->
+  <section class="content-section alt-bg" id="investing">
+    <div class="container">
+      <div class="section-eyebrow">Chapter 06</div>
+      <h2 class="section-title">Investing in Crypto</h2>
+      <p class="section-intro">Crypto offers extraordinary opportunity — and extraordinary risk. This chapter covers the honest mechanics of crypto markets and strategies that serious participants use.</p>
+
+      <div class="info-box warning">
+        <div class="info-box-label">Important Disclaimer</div>
+        <p>This is educational information, not financial advice. Cryptocurrency is highly speculative. Many people have lost significant sums. Never invest more than you can afford to lose entirely. Consider consulting a qualified financial advisor before making any investment decisions.</p>
+      </div>
+
+      <div class="card-grid three-col" style="margin-top:2.5rem">
+        <div class="card">
+          <h3>Dollar-Cost Averaging (DCA)</h3>
+          <p>Invest a fixed amount at regular intervals regardless of price — say $50 every week. This removes the pressure of timing the market. Over time, you buy more when prices are low and less when high, averaging out your cost basis. Widely considered the most reliable strategy for retail investors.</p>
+        </div>
+        <div class="card">
+          <h3>HODLing</h3>
+          <p>Buying and holding long-term, ignoring short-term volatility. Originates from a 2013 Bitcoin forum typo. The logic: if you believe in a project's long-term value, short-term swings are noise. Bitcoin has had 80%+ drawdowns multiple times — and recovered each time.</p>
+        </div>
+        <div class="card">
+          <h3>Portfolio Allocation</h3>
+          <p>Many investors keep the majority of their crypto allocation in BTC and ETH (the most established) and a small percentage in altcoins. Never put all your funds in one asset. Don't keep all crypto in one exchange. Diversify custody methods too.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-heading" style="margin-top:3rem">Understanding Market Cycles</h3>
+      <div class="two-col">
+        <div>
+          <p>Crypto markets historically move in 4-year cycles, closely tied to Bitcoin's <strong>halving events</strong> — when the reward for mining new Bitcoin blocks is cut in half. This reduces new supply, historically creating upward price pressure.</p>
+          <p style="margin-top:1rem">The psychological cycle of markets: Accumulation → Bull market euphoria → Distribution at peaks → Bear market despair → Accumulation again. Understanding which phase you're in helps manage emotions and expectations.</p>
+          <div class="cycle-steps">
+            <div class="cycle-step accumulation">Accumulation</div>
+            <div class="cycle-arrow">→</div>
+            <div class="cycle-step bull">Bull Run</div>
+            <div class="cycle-arrow">→</div>
+            <div class="cycle-step distribution">Distribution</div>
+            <div class="cycle-arrow">→</div>
+            <div class="cycle-step bear">Bear Market</div>
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading">Key Metrics to Understand</h3>
+          <div class="metrics-list">
+            <div class="metric-item">
+              <div class="metric-name">Market Cap</div>
+              <p>Price × Circulating Supply. A more honest measure of size than price alone. A $0.001 coin with 1 trillion supply has the same market cap as a $1 coin with 1 billion supply.</p>
+            </div>
+            <div class="metric-item">
+              <div class="metric-name">Circulating vs Total Supply</div>
+              <p>Circulating supply is what's currently tradeable. Total supply includes locked/unreleased tokens. If a project has 10% circulating and 90% locked, massive selling pressure may come when locks expire.</p>
+            </div>
+            <div class="metric-item">
+              <div class="metric-name">On-Chain Data</div>
+              <p>Unlike stock markets, all transactions are public. Metrics like active addresses, exchange inflows/outflows, miner behavior, and whale movements can indicate market sentiment.</p>
+            </div>
+            <div class="metric-item">
+              <div class="metric-name">Liquidity</div>
+              <p>How easily you can buy or sell without moving the price. Low liquidity assets can be manipulated easily and are hard to exit in a crash. Always check trading volume and order book depth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tax-box">
+        <h3>Taxes & Regulation</h3>
+        <p>In most countries, cryptocurrency is treated as property for tax purposes. This means:</p>
+        <ul>
+          <li>Selling crypto for fiat currency is a taxable event (capital gain or loss)</li>
+          <li>Trading one crypto for another is a taxable event</li>
+          <li>Using crypto to buy goods or services is a taxable event</li>
+          <li>Receiving crypto as income (mining, staking rewards) is taxed as ordinary income</li>
+          <li>Holding crypto is NOT a taxable event</li>
+        </ul>
+        <p style="margin-top:1rem">Keep meticulous records of every transaction. Tools like Koinly, CoinTracker, or TaxBit can help automate this. Consult a tax professional familiar with crypto in your jurisdiction.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: GLOSSARY -->
+  <section class="content-section" id="glossary">
+    <div class="container">
+      <div class="section-eyebrow">Reference</div>
+      <h2 class="section-title">Crypto Glossary</h2>
+      <p class="section-intro">A–Z definitions for the most important terms in cryptocurrency and blockchain.</p>
+
+      <div class="glossary-search-wrap">
+        <input type="text" id="glossarySearch" placeholder="Search terms..." class="glossary-search" />
+        <span class="search-icon">⌕</span>
+      </div>
+
+      <div class="glossary-grid" id="glossaryGrid">
+
+        <div class="gloss-item" data-term="address">
+          <dt>Address</dt>
+          <dd>A unique string of characters (like an account number) used to send and receive cryptocurrency. Derived from your public key. Safe to share.</dd>
+        </div>
+        <div class="gloss-item" data-term="airdrop">
+          <dt>Airdrop</dt>
+          <dd>Free distribution of tokens to wallet addresses, usually to reward early users or promote a new project.</dd>
+        </div>
+        <div class="gloss-item" data-term="altcoin">
+          <dt>Altcoin</dt>
+          <dd>Any cryptocurrency other than Bitcoin. Includes Ethereum, Solana, and thousands of smaller projects.</dd>
+        </div>
+        <div class="gloss-item" data-term="amm automated market maker">
+          <dt>AMM (Automated Market Maker)</dt>
+          <dd>A smart contract protocol that prices assets algorithmically using liquidity pools, replacing traditional order books. Powers DEXs like Uniswap.</dd>
+        </div>
+        <div class="gloss-item" data-term="bear market">
+          <dt>Bear Market</dt>
+          <dd>A prolonged period of falling prices, typically defined as a 20%+ decline from recent highs. Often accompanied by low trading volume and pessimism.</dd>
+        </div>
+        <div class="gloss-item" data-term="bitcoin btc">
+          <dt>Bitcoin (BTC)</dt>
+          <dd>The first and largest cryptocurrency by market cap. Created in 2009, capped at 21 million coins, used as a store of value and peer-to-peer payment network.</dd>
+        </div>
+        <div class="gloss-item" data-term="block">
+          <dt>Block</dt>
+          <dd>A batch of validated transactions permanently recorded in the blockchain. Each block references the previous one, forming the chain.</dd>
+        </div>
+        <div class="gloss-item" data-term="blockchain">
+          <dt>Blockchain</dt>
+          <dd>A distributed, append-only ledger where data is stored in cryptographically linked blocks. Maintained by a decentralized network of nodes.</dd>
+        </div>
+        <div class="gloss-item" data-term="bull market">
+          <dt>Bull Market</dt>
+          <dd>A sustained period of rising prices. Characterized by optimism, high volume, and media attention.</dd>
+        </div>
+        <div class="gloss-item" data-term="cold wallet storage">
+          <dt>Cold Wallet / Cold Storage</dt>
+          <dd>Keeping private keys on a device that is never connected to the internet. Hardware wallets (Ledger, Trezor) are the most common form.</dd>
+        </div>
+        <div class="gloss-item" data-term="consensus mechanism">
+          <dt>Consensus Mechanism</dt>
+          <dd>The rules by which nodes in a blockchain network agree on the valid state of the ledger. Examples: Proof of Work, Proof of Stake.</dd>
+        </div>
+        <div class="gloss-item" data-term="cryptography">
+          <dt>Cryptography</dt>
+          <dd>Mathematical techniques for securing information. Used in crypto to sign transactions, generate addresses, and link blocks together.</dd>
+        </div>
+        <div class="gloss-item" data-term="dao decentralized autonomous organization">
+          <dt>DAO</dt>
+          <dd>Decentralized Autonomous Organization. A community governed by smart contracts and token-holder votes rather than traditional management.</dd>
+        </div>
+        <div class="gloss-item" data-term="defi decentralized finance">
+          <dt>DeFi</dt>
+          <dd>Decentralized Finance. Financial services (lending, trading, insurance) built on public blockchains using smart contracts — no banks required.</dd>
+        </div>
+        <div class="gloss-item" data-term="dex decentralized exchange">
+          <dt>DEX</dt>
+          <dd>Decentralized Exchange. A peer-to-peer trading platform powered by smart contracts. No account needed; trade directly from your wallet.</dd>
+        </div>
+        <div class="gloss-item" data-term="ethereum eth">
+          <dt>Ethereum (ETH)</dt>
+          <dd>The leading smart contract platform. Programmable blockchain that powers DeFi, NFTs, and DAOs. Switched to Proof of Stake in 2022 (The Merge).</dd>
+        </div>
+        <div class="gloss-item" data-term="fiat currency">
+          <dt>Fiat Currency</dt>
+          <dd>Government-issued money (USD, EUR, KES) that is not backed by a physical commodity. Its value is based on government decree and public trust.</dd>
+        </div>
+        <div class="gloss-item" data-term="fork hard soft">
+          <dt>Fork (Hard / Soft)</dt>
+          <dd>A change to blockchain protocol rules. A soft fork is backward-compatible. A hard fork creates a permanent split — e.g., Bitcoin and Bitcoin Cash forked in 2017.</dd>
+        </div>
+        <div class="gloss-item" data-term="gas fee">
+          <dt>Gas Fee</dt>
+          <dd>The fee paid to validators for processing a transaction on Ethereum. Measured in "gwei" (billionths of ETH). Fluctuates with network congestion.</dd>
+        </div>
+        <div class="gloss-item" data-term="halving">
+          <dt>Halving</dt>
+          <dd>An event (roughly every 4 years) where Bitcoin's block reward is cut in half, reducing new supply issuance. A key driver of Bitcoin's supply scarcity.</dd>
+        </div>
+        <div class="gloss-item" data-term="hash function">
+          <dt>Hash / Hash Function</dt>
+          <dd>A mathematical function that converts any data into a fixed-length fingerprint. Changing any input changes the output completely. Used to link blocks and verify integrity.</dd>
+        </div>
+        <div class="gloss-item" data-term="hodl hold">
+          <dt>HODL</dt>
+          <dd>Originally a typo for "hold." Now means holding cryptocurrency long-term regardless of volatility, rather than actively trading.</dd>
+        </div>
+        <div class="gloss-item" data-term="hot wallet">
+          <dt>Hot Wallet</dt>
+          <dd>A software wallet connected to the internet. Convenient but more vulnerable to online attacks than cold storage.</dd>
+        </div>
+        <div class="gloss-item" data-term="impermanent loss">
+          <dt>Impermanent Loss</dt>
+          <dd>A loss that liquidity providers can experience when the price ratio of their deposited tokens changes. Unique to AMM-based DEXs.</dd>
+        </div>
+        <div class="gloss-item" data-term="layer 2 l2 scaling">
+          <dt>Layer 2 (L2)</dt>
+          <dd>A secondary network built on top of a blockchain (Layer 1) to improve speed and reduce costs. Examples: Arbitrum, Optimism, Lightning Network (for Bitcoin).</dd>
+        </div>
+        <div class="gloss-item" data-term="liquidity pool">
+          <dt>Liquidity Pool</dt>
+          <dd>A smart contract holding pairs of tokens that users can trade against. Liquidity providers deposit tokens and earn fees from trades.</dd>
+        </div>
+        <div class="gloss-item" data-term="market cap capitalization">
+          <dt>Market Cap</dt>
+          <dd>Price multiplied by circulating supply. The standard measure of a cryptocurrency's total market value.</dd>
+        </div>
+        <div class="gloss-item" data-term="mempool memory pool">
+          <dt>Mempool</dt>
+          <dd>The waiting area for transactions that have been broadcast but not yet included in a block. Higher fee transactions get prioritized.</dd>
+        </div>
+        <div class="gloss-item" data-term="mining miner">
+          <dt>Mining</dt>
+          <dd>The process of validating transactions and adding blocks to a Proof of Work blockchain by solving computational puzzles. Miners earn block rewards and fees.</dd>
+        </div>
+        <div class="gloss-item" data-term="nft non-fungible token">
+          <dt>NFT (Non-Fungible Token)</dt>
+          <dd>A unique token on a blockchain representing ownership of a specific digital item. Unlike BTC or ETH, each NFT is one-of-a-kind and cannot be exchanged 1:1.</dd>
+        </div>
+        <div class="gloss-item" data-term="node">
+          <dt>Node</dt>
+          <dd>A computer that participates in a blockchain network by holding a copy of the ledger and verifying transactions. Anyone can run one.</dd>
+        </div>
+        <div class="gloss-item" data-term="oracle">
+          <dt>Oracle</dt>
+          <dd>A service that feeds real-world data (prices, weather, sports results) into smart contracts. Chainlink is the leading oracle network.</dd>
+        </div>
+        <div class="gloss-item" data-term="private key">
+          <dt>Private Key</dt>
+          <dd>A secret cryptographic key that gives you control of your crypto. Never share it. Losing it means losing access permanently.</dd>
+        </div>
+        <div class="gloss-item" data-term="proof of stake pos">
+          <dt>Proof of Stake (PoS)</dt>
+          <dd>A consensus mechanism where validators lock up ("stake") crypto as collateral to earn the right to validate blocks. More energy-efficient than PoW.</dd>
+        </div>
+        <div class="gloss-item" data-term="proof of work pow">
+          <dt>Proof of Work (PoW)</dt>
+          <dd>The original Bitcoin consensus mechanism. Miners compete to solve computational puzzles. Energy-intensive but highly secure and battle-tested.</dd>
+        </div>
+        <div class="gloss-item" data-term="public key">
+          <dt>Public Key</dt>
+          <dd>Derived mathematically from your private key. Used to generate your wallet address. Safe to share — it's how people send you funds.</dd>
+        </div>
+        <div class="gloss-item" data-term="rug pull scam">
+          <dt>Rug Pull</dt>
+          <dd>A scam where developers abandon a project and drain its liquidity after attracting investor funds. Common in DeFi and NFT spaces.</dd>
+        </div>
+        <div class="gloss-item" data-term="seed phrase recovery mnemonic">
+          <dt>Seed Phrase</dt>
+          <dd>12 or 24 words that can restore your entire wallet and all its keys. Write it on paper. Never store digitally. Guard it like cash.</dd>
+        </div>
+        <div class="gloss-item" data-term="smart contract">
+          <dt>Smart Contract</dt>
+          <dd>Self-executing code on a blockchain that automatically enforces agreed-upon rules. No intermediary needed. Powers DeFi, NFTs, and DAOs.</dd>
+        </div>
+        <div class="gloss-item" data-term="stablecoin">
+          <dt>Stablecoin</dt>
+          <dd>A token pegged to a stable asset (usually USD). Examples: USDC (backed by dollar reserves), DAI (backed by crypto collateral).</dd>
+        </div>
+        <div class="gloss-item" data-term="staking">
+          <dt>Staking</dt>
+          <dd>Locking up crypto to support a PoS network's operations in exchange for rewards. A way to earn passive income on holdings.</dd>
+        </div>
+        <div class="gloss-item" data-term="token">
+          <dt>Token</dt>
+          <dd>A digital asset built on an existing blockchain using a smart contract, as opposed to a coin that has its own blockchain.</dd>
+        </div>
+        <div class="gloss-item" data-term="transaction fee">
+          <dt>Transaction Fee</dt>
+          <dd>A small amount paid to network validators for processing and confirming a transaction. Varies by network and congestion.</dd>
+        </div>
+        <div class="gloss-item" data-term="wallet">
+          <dt>Wallet</dt>
+          <dd>Software or hardware that stores your private keys and lets you manage your crypto. It doesn't hold coins — the blockchain does.</dd>
+        </div>
+        <div class="gloss-item" data-term="web3">
+          <dt>Web3</dt>
+          <dd>A vision of a decentralized internet where users own their data and digital assets, powered by blockchains and smart contracts.</dd>
+        </div>
+        <div class="gloss-item" data-term="whale">
+          <dt>Whale</dt>
+          <dd>An individual or entity holding a large enough position to significantly influence market prices when they buy or sell.</dd>
+        </div>
+        <div class="gloss-item" data-term="yield farming">
+          <dt>Yield Farming</dt>
+          <dd>Maximizing returns by moving crypto across DeFi protocols to take advantage of the best interest rates and token rewards.</dd>
+        </div>
+
+      </div>
+      <div class="glossary-empty" id="glossaryEmpty" style="display:none">No matching terms found.</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Crypto<span>Base</span></div>
+        <p>An independent educational resource. Not financial advice. Always do your own research.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Chapters</div>
+          <a href="#what-is-crypto">What is Crypto</a>
+          <a href="#blockchain">Blockchain</a>
+          <a href="#coins">Coins & Tokens</a>
+          <a href="#wallets">Wallets & Security</a>
+          <a href="#defi">DeFi</a>
+          <a href="#investing">Investing</a>
+          <a href="#glossary">Glossary</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Further Reading</div>
+          <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">Bitcoin Whitepaper</a>
+          <a href="https://ethereum.org/en/whitepaper/" target="_blank" rel="noopener">Ethereum Whitepaper</a>
+          <a href="https://www.investopedia.com/crypto" target="_blank" rel="noopener">Investopedia Crypto</a>
+          <a href="https://www.coindesk.com" target="_blank" rel="noopener">CoinDesk News</a>
+          <a href="https://defillama.com" target="_blank" rel="noopener">DeFiLlama (TVL Data)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">CryptoBase is for educational purposes only. Not financial advice. © 2025</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
